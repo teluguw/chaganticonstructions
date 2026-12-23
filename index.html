@@ -14,6 +14,7 @@
 --bg:light-dark(#ffffff,#0c1320);--ink:light-dark(#101a2b,#eef1f6);--soft:light-dark(#566074,#a4aec0);--line:light-dark(#d5d9e0,#2d384c);--plate:light-dark(#f1f1ef,#172133);
 --night:#0b1f3f;--onnight:#ffffff;--nightsoft:#bccbe4;--act:#f0813a;--onact:#1a0f06;--w:1320px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}html,body{overflow-x:clip}html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--face)}h1,h2,h3,p,ul{margin:0}
 h1,h2{font-family:var(--disp);font-weight:500;line-height:1.05;letter-spacing:-.025em;overflow-wrap:break-word;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,56px)}
@@ -34,8 +35,8 @@ header .btn{min-height:44px;min-width:44px;padding:8px 18px;background:var(--onn
 @media(max-width:980px){.hero picture img{height:auto;min-height:0;aspect-ratio:1;object-position:50% 78%}.hero{padding-top:0}.hero .t{position:relative;padding-bottom:30px;background:none}}
 </style>
 <header><div class="in"><a class="mark" href="#top" aria-label="Chaganti Constructions Pvt Ltd, home"><img src="img/mark.png" width="276" height="280" alt=""><img class="wd" src="img/word.png" width="419" height="117" alt="Chaganti Constructions Pvt Ltd"></a>
-<nav aria-label="Main" id="nav"><a href="#build">Construction</a><a href="#catalogue">Windows and doors</a><a href="#compare">uPVC or aluminium</a><a href="#enquire">Contact</a></nav><a class="btn" href="#enquire">Enquiry<span id="n"></span></a><button class="btn" id="mb" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1.5h22M0 8h22M0 14.5h22" stroke="currentColor" stroke-width="2.4"/></svg></button></div></header>
-<main id="top"><section class="hero"><div class="t"><h1>Villas, homes and the windows in them.</h1><p>Construction in Hyderabad, with uPVC and aluminium windows made to your size.</p><div class="acts"><a class="btn" href="#catalogue">See the windows</a><a class="btn alt" href="#enquire">Ask for an estimate</a></div></div>
+<nav aria-label="Main" id="nav"><a href="#build">Construction</a><a href="#tour">See them on a house</a><a href="#catalogue">Windows and doors</a><a href="#compare">uPVC or aluminium</a><a href="#enquire">Contact</a></nav><a class="btn" href="#enquire">Enquiry<span id="n"></span></a><button class="btn" id="mb" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1.5h22M0 8h22M0 14.5h22" stroke="currentColor" stroke-width="2.4"/></svg></button></div></header>
+<main id="top"><section class="hero"><div class="t"><h1>Villas, homes and the windows in them.</h1><p>Construction in Hyderabad, with uPVC and aluminium windows made to your size.</p><div class="acts"><a class="btn" href="#tour">See the windows</a><a class="btn alt" href="#enquire">Ask for an estimate</a></div></div>
 <picture><source media="(max-width:980px)" srcset="img/villa-tall.webp"><img src="img/villa.webp" width="1920" height="1080" alt="A three-storey villa at dusk with lit rooms behind full-height glass, reflected in a pool"></picture></section>
 
 <style>
@@ -49,6 +50,22 @@ header .btn{min-height:44px;min-width:44px;padding:8px 18px;background:var(--onn
 <div id="cmp"><img src="img/villa.webp" width="1920" height="1080" loading="lazy" alt="The finished villa"><img class="a" src="img/site.webp" width="1920" height="1080" loading="lazy" alt="The same villa as a concrete frame with brick walls and scaffolding"><i></i><b style="left:14px">Structure</b><b style="right:14px">Finished</b><input id="ba" type="range" min="4" max="96" value="52" aria-label="Compare structure and finished home"></div>
 <p class="note">Design visualisation, not a completed project.</p>
 <ul class="sv"><li><h3>Independent houses</h3><p>Plot to handover, on your approved plan.</p></li><li><h3>Villas and apartments</h3><p>Structure, finishes and joinery together.</p></li><li><h3>Commercial buildings</h3><p>Offices, shops and glazed fronts.</p></li><li><h3>Window replacement</h3><p>Old frames out, new ones fitted and sealed.</p></li></ul></div></section>
+
+<style>
+#tour{position:relative;background:var(--night);color:var(--onnight);height:920vh}
+#tour .st{position:sticky;top:80px;height:calc(100vh - 80px);height:calc(100svh - 80px);overflow:clip}
+#cv{position:absolute;inset:0;width:100%;height:100%;background:var(--night)}
+#tour .pn{position:absolute;left:max(4vw,18px,(100% - var(--w))/2);top:50%;transform:translateY(-54%);width:min(390px,36vw);padding:28px;background:rgb(11 31 63/.88);border-radius:4px}
+#tour h2{font-size:clamp(27px,2.7vw,38px)}#tour .pn p{margin-top:12px;color:var(--nightsoft)}#tour dl{margin:18px 0 22px}#tour dt{font-weight:600;font-size:15px}#tour dd{margin:2px 0 12px;color:var(--nightsoft);font-size:15px}
+#tour .ls{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:safe center;gap:4px;padding:10px max(4vw,18px);background:rgb(11 31 63/.88);overflow-x:auto;scrollbar-width:none}
+#tour .ls button{flex:none;min-height:44px;padding:8px 14px;border:0;border-radius:3px;background:none;color:var(--nightsoft);font-size:15px}#tour .ls button:hover{color:var(--onnight)}#tour .ls button[aria-current=true]{background:var(--act);color:var(--onact);font-weight:600}
+#hs button{position:absolute;width:44px;height:44px;margin:-22px;padding:0;border:0;background:none}#hs button::before{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--act);box-shadow:0 0 0 5px rgb(255 255 255/.5)}#hs button:hover::before{inset:7px}#hs span{position:absolute;bottom:42px;left:50%;transform:translateX(-50%);padding:5px 11px;background:var(--night);white-space:nowrap;font-size:14px;opacity:0;pointer-events:none}#hs button:hover span,#hs button:focus-visible span{opacity:1}
+@media(max-width:860px){#cv{height:43%}#tour .pn{left:0;right:0;top:43%;bottom:64px;width:auto;transform:none;padding:16px 18px 8px;background:var(--night);border-radius:0;overflow:auto}#tour .pn p{margin-top:6px;font-size:15px;line-height:1.45}#tour dl{margin:9px 0 10px}#tour dt{font-size:14px}#tour dd{margin:0 0 6px;font-size:14px;line-height:1.4}#tour h2{font-size:24px}#tour .ls{justify-content:flex-start;border-top:1px solid #34425e;background:var(--night)}#hs button{width:30px;height:30px;margin:-15px}#hs button::before{inset:8px;box-shadow:0 0 0 4px rgb(255 255 255/.5)}#hs span{display:none}#tour .btn{min-height:44px;padding:8px 16px;font-size:15px}}
+@media(max-width:860px) and (max-height:700px){#tour dt:nth-of-type(2),#tour dd:nth-of-type(2){display:none}#cv{height:40%}#tour .pn{top:40%}}
+</style>
+<section id="tour" aria-label="Windows on the house"><div class="st"><canvas id="cv" role="img" aria-label="The villa, moving closer to each window as you scroll"></canvas><div id="hs"></div>
+<div class="pn"><h2 id="th" aria-live="polite">Walk up to every window</h2><p id="tp">Scroll to move closer to the house, or tap a window to go straight to it.</p><dl id="td" hidden><dt>How it opens</dt><dd id="to"></dd><dt>Good for</dt><dd id="tg"></dd></dl><div class="acts" id="ta" hidden><button class="btn" id="ts">Set size and finish</button><button class="btn alt" id="tt2">Close it</button></div></div>
+<div class="ls" id="tl" role="group" aria-label="Windows on this house"></div></div></section>
 
 <style>
 #catalogue{background:var(--plate)}.tools{display:flex;flex-wrap:wrap;gap:12px 24px;margin:34px 0 28px;align-items:center}.seg{display:flex;box-shadow:inset 0 0 0 1.5px var(--ink);border-radius:2px;overflow:clip}.seg button{min-height:46px;border:0;background:none;padding:8px 18px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg button:focus-visible{outline-offset:-5px}#count{color:var(--soft)}
@@ -197,6 +214,41 @@ $('list').onclick=e=>{const b=e.target.closest('button');if(b){L.splice(+b.datas
 $('f').addEventListener('input',save);$('f').onsubmit=e=>e.preventDefault();
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('said').textContent='Copied. Paste it into WhatsApp, SMS or email.'}catch{$('said').textContent='Copying is blocked here. Use Send on WhatsApp instead.'}};
 list();
+
+// Windows on the house: the page scroll drives a rendered camera move
+{const T=[['u-cb','Casement with top light','uPVC. Two hinged sashes sit under one fixed pane. The fixed pane brings daylight deeper into the room.','The sash swings outward on side hinges.','Bedrooms and side walls that need both light and air.',.428,.47],
+['a-ls','Sliding door','Slim aluminium. Tall glass panels run on a floor track between the living room and the terrace. Up to 3 metres wide, it is also made in uPVC.','One panel slides behind the next, so it takes no floor space.','Living rooms, balconies and terraces.',.6,.71],
+['a-cw','Structural glazing','Aluminium. Glass panes stacked over several floors on slim bars, so a staircase gets daylight from top to bottom.','It stays fixed. Air comes from other windows nearby.','Stairwells, offices and showroom fronts.',.815,.41],
+['u-c2','Casement window','uPVC. The frame holds two hinged sashes that press tight against a rubber seal when shut, which helps keep out dust and noise.','The sash swings out like a small door and opens the full width.','Bedrooms, kitchens and rooms facing a road.',.875,.515],
+['u-tt','Tilt and turn window','uPVC. One handle gives two positions. Tilted, it lets air in at the top. Turned, the whole sash swings open for cleaning.','Shown tilted. Turn the handle further and it opens like a door.','Upper floors and children’s rooms.',.92,.535],
+['u-s2','Two-track sliding window','uPVC, here in black. Two glass sashes sit on two tracks in one frame. A third track can carry a mosquito mesh.','Push one sash sideways behind the other.','Rooms beside a path or entrance, where a sash cannot swing out.',.928,.7]];
+let n=1;const S=T.map(t=>{const a=n+7,b=a+(t[0]=='a-cw'?0:3);n=b+1;return {id:t[0],a,b}}),N=n,F=Array(N),sec=$('tour'),cv=$('cv'),cx=cv.getContext('2d'),red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// timeline in screen heights: short intro, then travel, open and hold for each window
+let y=.35;const K=[[0,0],[y,0]];S.forEach((s,i)=>{const f=i?S[i-1].b:0;y+=.62;K.push([y,s.a]);y+=.36;K.push([y,s.b]);s.at=y+.16;y+=.36;K.push([y,s.b])});
+const H=()=>sec.offsetHeight-innerHeight+80,top=()=>sec.getBoundingClientRect().top-80;
+let cur=0,goal=0,shut=-1,on=-2,run=0;
+const want=()=>{const p=Math.min(1,Math.max(0,-top()/H()))*y;for(let i=1;i<K.length;i++)if(p<=K[i][0]){const [a,b]=K[i-1],[c,d]=K[i];return b+(d-b)*(c>a?(p-a)/(c-a):1)}return N-1};
+const near=i=>{for(let d=0;d<N;d++){if(F[i-d]?.ok)return F[i-d];if(F[i+d]?.ok)return F[i+d]}};
+let bx={x:0,y:0,w:1,h:1};
+function put(im,a){const w=cv.width,h=cv.height,k=Math.max(w/im.width,h/im.height),W=im.width*k,Q=im.height*k,x=(w-W)*(innerWidth>860?.5:.72),q=(h-Q)/2;cx.globalAlpha=a;cx.drawImage(im,x,q,W,Q);bx={x,y:q,w:W,h:Q}}
+function paint(){const i=Math.floor(cur),t=cur-i,a=near(i),b=near(Math.min(N-1,i+1));if(!a)return;put(a,1);if(t>.02&&b&&b!=a)put(b,t);
+ const d=cv.width/cv.clientWidth,show=cur<.6;$('hs').hidden=!show;if(show)[...$('hs').children].forEach((e,j)=>{const x=(bx.x+T[j][5]*bx.w)/d,q=(bx.y+T[j][6]*bx.h)/d;e.style.left=x+'px';e.style.top=q+'px';e.hidden=x<12||x>cv.clientWidth-12})}
+function text(){let i=-1;S.forEach((s,j)=>{if(goal>=s.a-3)i=j});if(i!=on){on=i;document.querySelector('#tour .pn').scrollTop=0;const t=T[i];$('th').textContent=t?t[1]:'Walk up to every window';$('tp').textContent=t?t[2]:'Scroll to move closer to the house, or tap a window to go straight to it.';$('td').hidden=$('ta').hidden=!t;if(t){$('to').textContent=t[3];$('tg').textContent=t[4];$('tt2').hidden=S[i].a==S[i].b}
+  [...$('tl').children].forEach((b,j)=>{b.setAttribute('aria-current',j==i);if(j==i)$('tl').scrollTo({left:b.offsetLeft-$('tl').clientWidth/2+b.offsetWidth/2,behavior:red?'auto':'smooth'})})}
+ if(i>=0)$('tt2').textContent=(shut>=0?shut==S[i].b:goal>S[i].a+.5)?'Close it':'Open it'}
+function step(){const d=goal-cur;if(Math.abs(d)<.01||red){cur=goal;paint();run=0;return}cur+=Math.sign(d)*Math.min(Math.abs(d),Math.max(.02,Math.min(.3,Math.abs(d)*.16)));paint();run=requestAnimationFrame(step)}
+const go=()=>{text();if(!run)run=requestAnimationFrame(step)};
+const size=()=>{const d=Math.min(devicePixelRatio||1,1.5);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;paint()};
+addEventListener('scroll',()=>{const w=want();if(shut<0||Math.abs(w-base)>.4){shut=-1;goal=w;go()}},{passive:true});let base=0;
+$('tt2').onclick=()=>{const s=S[on],open=shut>=0?shut==s.b:goal>s.a+.5;base=want();shut=goal=open?s.a:s.b;go()};
+$('ts').onclick=()=>open(by(S[on].id));
+const jump=i=>{shut=-1;scrollTo({top:scrollY+top()+S[i].at/y*H(),behavior:'instant'})};
+$('tl').innerHTML=T.map((t,i)=>`<button data-i="${i}">${t[1]}</button>`).join('');$('hs').innerHTML=T.map((t,i)=>`<button data-i="${i}" aria-label="${t[1]}"><span>${t[1]}</span></button>`).join('');
+for(const k of['tl','hs'])$(k).onclick=e=>{const b=e.target.closest('button');if(b)jump(+b.dataset.i)};
+// key pictures first, then the frames between them
+function load(){const q=[0,...S.flatMap(s=>[s.a,s.b]),...Array(N).keys()].filter((v,i,a)=>a.indexOf(v)==i);let busy=0;const next=()=>{while(busy<6&&q.length){const i=q.shift(),m=new Image;busy++;m.onload=()=>{m.ok=1;busy--;if(!run)paint();next()};m.onerror=()=>{busy--;next()};m.src='tour/f'+String(i).padStart(3,'0')+'.webp';F[i]=m}};next()}
+const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();load()}},{rootMargin:'2200px'});io.observe(sec);
+const ro=new ResizeObserver(()=>{size();goal=want();go()});ro.observe(cv)}
 // Structure to finished home
 $('ba').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
 }</script></body></html>
