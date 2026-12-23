@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chaganticonstructions.com/sitemap.xml
