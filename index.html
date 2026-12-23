@@ -26,17 +26,17 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{c
 </style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--night);color:var(--onnight);padding:0 max(4vw,18px)}header .in{display:flex;align-items:center;gap:30px;min-height:80px}
-.mark{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font:600 18px/1.1 var(--disp)}.mark img{height:62px;width:auto}.mark .wd{height:42px}@media(max-width:400px){.mark{gap:8px}.mark img{height:52px}.mark .wd{height:36px}}nav{display:flex;gap:28px;font-size:15px}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
-header .btn{min-height:44px;padding:8px 18px;background:var(--onnight);color:var(--night);white-space:nowrap}@media(max-width:860px){nav{display:none}}
+.mark{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font:600 18px/1.1 var(--disp)}.mark img{height:62px;width:auto}.mark .wd{height:42px}@media(max-width:480px){.mark{gap:6px}.mark img{height:44px}.mark .wd{height:28px}}@media(max-width:350px){.mark img{height:38px}.mark .wd{height:23px}}nav{display:flex;gap:28px;font-size:15px}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;min-width:44px;padding:8px 18px;background:var(--onnight);color:var(--night);white-space:nowrap}#mb{display:none}nav a{white-space:nowrap}@media(max-width:980px){header .in{gap:10px;flex-wrap:wrap;padding-block:9px}#n:not(:empty){margin-left:5px}#mb{display:inline-flex;background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}nav{display:none;order:9;flex-basis:100%;flex-direction:column;gap:0;padding-bottom:10px}nav.on{display:flex}nav a{padding:13px 0;border-top:1px solid #34425e;font-size:17px}}@media(max-width:400px){header .in{gap:8px}header .btn{padding:8px 9px!important;font-size:14px}}
 .hero{position:relative;background:var(--night);color:var(--onnight);overflow:clip}.hero picture img{width:100%;height:min(56.25vw,calc(100vh - 80px),900px);min-height:520px;object-fit:cover;object-position:70% 60%}
-.hero .t{position:absolute;inset:0;background:linear-gradient(100deg,rgb(11 31 63/.74),rgb(11 31 63/.45) 32%,transparent 52%);padding:clamp(28px,5vw,84px) max(4vw,18px)}h1{font-size:clamp(38px,4.7vw,72px);max-width:9.5em}.hero p{margin:18px 0 28px;font-size:18px;max-width:31ch}
-@media(min-width:861px){h1{max-width:7.2em}}
-@media(max-width:860px){.hero picture img{height:auto;min-height:0;aspect-ratio:1;object-position:50% 78%}.hero{padding-top:0}.hero .t{position:relative;padding-bottom:30px;background:none}}
+.hero .t{position:absolute;inset:0;background:linear-gradient(100deg,rgb(11 31 63/.74),rgb(11 31 63/.45) 32%,transparent 52%);padding:clamp(28px,5vw,84px) max(4vw,18px,(100% - var(--w))/2)}h1{font-size:clamp(38px,4.7vw,72px);max-width:9.5em}.hero p{margin:18px 0 28px;font-size:18px;max-width:31ch}
+@media(min-width:981px){h1{max-width:7.2em}}
+@media(max-width:980px){.hero picture img{height:auto;min-height:0;aspect-ratio:1;object-position:50% 78%}.hero{padding-top:0}.hero .t{position:relative;padding-bottom:30px;background:none}}
 </style>
 <header><div class="in"><a class="mark" href="#top" aria-label="Chaganti Constructions Pvt Ltd, home"><img src="img/mark.png" width="276" height="280" alt=""><img class="wd" src="img/word.png" width="419" height="117" alt="Chaganti Constructions Pvt Ltd"></a>
-<nav aria-label="Main"><a href="#build">Construction</a><a href="#catalogue">Windows and doors</a><a href="#compare">uPVC or aluminium</a><a href="#enquire">Contact</a></nav><a class="btn" href="#enquire">Enquiry<span id="n"></span></a></div></header>
+<nav aria-label="Main" id="nav"><a href="#build">Construction</a><a href="#catalogue">Windows and doors</a><a href="#compare">uPVC or aluminium</a><a href="#enquire">Contact</a></nav><a class="btn" href="#enquire">Enquiry<span id="n"></span></a><button class="btn" id="mb" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1.5h22M0 8h22M0 14.5h22" stroke="currentColor" stroke-width="2.4"/></svg></button></div></header>
 <main id="top"><section class="hero"><div class="t"><h1>Villas, homes and the windows in them.</h1><p>Construction in Hyderabad, with uPVC and aluminium windows made to your size.</p><div class="acts"><a class="btn" href="#catalogue">See the windows</a><a class="btn alt" href="#enquire">Ask for an estimate</a></div></div>
-<picture><source media="(max-width:860px)" srcset="img/villa-tall.webp"><img src="img/villa.webp" width="1920" height="1080" alt="A three-storey villa at dusk with lit rooms behind full-height glass, reflected in a pool"></picture></section>
+<picture><source media="(max-width:980px)" srcset="img/villa-tall.webp"><img src="img/villa.webp" width="1920" height="1080" alt="A three-storey villa at dusk with lit rooms behind full-height glass, reflected in a pool"></picture></section>
 
 <style>
 #cmp{--x:52%;position:relative;margin-top:40px;overflow:clip;border-radius:2px}#cmp img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}#cmp .a{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
@@ -58,7 +58,7 @@ header .btn{min-height:44px;padding:8px 18px;background:var(--onnight);color:var
 </style>
 <section class="band" id="catalogue"><div class="in"><h2>Windows and doors catalogue</h2><p class="lead">Tap a colour to see the frame in that finish. Open a design to set your size and glass, then add it to your enquiry.</p>
 <div class="tools"><div class="seg" role="group" aria-label="Material" id="fm"><button data-v="" aria-pressed="true">All</button><button data-v="u" aria-pressed="false">uPVC</button><button data-v="a" aria-pressed="false">Aluminium</button></div><div class="seg" role="group" aria-label="Type" id="fk"><button data-v="" aria-pressed="true">All</button><button data-v="w" aria-pressed="false">Windows</button><button data-v="d" aria-pressed="false">Doors</button></div><span id="count" aria-live="polite"></span></div>
-<ul id="grid"></ul><p class="note" style="margin-top:36px">Size ranges are typical guide values, confirmed after site measurement. Colours on screen can differ from the real finish.</p></div></section>
+<ul id="grid"></ul><noscript><p class="lead">Please turn on JavaScript in your browser to see the catalogue.</p></noscript><p class="note" style="margin-top:36px">Size ranges are typical guide values, confirmed after site measurement. Colours on screen can differ from the real finish.</p></div></section>
 
 <style>
 #compare{background:var(--night);color:var(--onnight)}#compare>img{width:100%;height:auto;max-height:86vh;object-fit:cover}#compare .c{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:48px}#compare .lead{color:var(--nightsoft)}
@@ -77,29 +77,30 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 <style>
 #enquire .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,110px)}label{display:block;font-weight:600;font-size:15px;margin-top:18px}input,select,textarea{display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 12px;border:1.5px solid var(--soft);border-radius:2px;background:var(--bg);font-size:16px}
 #list{padding:0;margin:24px 0 0;list-style:none}#list li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}#list img{width:92px;height:80px;object-fit:cover}#list span{font-size:15px;color:var(--soft);display:block}#list button{min-height:44px;border:0;background:none;text-decoration:underline}
-.tot{border-top:1.5px solid var(--ink);padding-top:14px;font-weight:600}#empty{margin-top:20px;color:var(--soft);font-size:17px}.reg{margin-top:40px;font-style:normal}#said{min-height:1.6em;margin-top:10px;font-size:15px}@media(max-width:860px){#enquire .in{grid-template-columns:minmax(0,1fr)}#list li{gap:12px;grid-template-columns:76px minmax(0,1fr) auto}#list img{width:76px;height:66px}}
+.tot{border-top:1.5px solid var(--ink);padding-top:14px;font-weight:600}#empty{margin-top:20px;color:var(--soft);font-size:17px}.reg{margin-top:40px;font-style:normal}.reg a{display:block;width:fit-content;max-width:100%;padding:10px 0;font-size:17px;overflow-wrap:anywhere}#said{min-height:1.6em;margin-top:10px;font-size:15px}@media(max-width:860px){#enquire .in{grid-template-columns:minmax(0,1fr)}#list li{gap:12px;grid-template-columns:76px minmax(0,1fr) auto}#list img{width:76px;height:66px}}
 footer{background:var(--night);color:var(--onnight);padding:52px max(4vw,18px)}footer .in{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between}footer strong{font:600 24px/1.2 var(--disp)}footer p{color:var(--nightsoft);font-size:14px;margin-top:8px;max-width:60ch}footer a{display:inline-block;padding:10px 20px 10px 0}
 </style>
 <section class="band" id="enquire"><div class="in"><div><h2>Send us your list</h2><p id="empty">No windows added yet. Open any design in the <a href="#catalogue">catalogue</a> to add it, or just fill in the form.</p><ul id="list"></ul><p class="tot" id="tot"></p>
-<address class="reg"><h3>Based in</h3>Hyderabad, Telangana<br><span id="ph"></span></address></div>
+<address class="reg"><h3>Talk to us</h3><a href="tel:+919840475685">+91 98404 75685</a><a href="https://wa.me/919840475685" target="_blank" rel="noopener">Chat on WhatsApp</a><a href="mailto:chaganticonstructionspvtltd@gmail.com">chaganticonstructionspvtltd@gmail.com</a></address></div>
 <form id="f"><label for="name" style="margin-top:0">Your name</label><input id="name" autocomplete="name"><label for="tel">Phone number</label><input id="tel" type="tel" autocomplete="tel"><label for="area">Site location</label><input id="area" autocomplete="address-level2">
 <label for="need">What do you need?</label><select id="need"><option>Windows and doors</option><option>New house or villa</option><option>Commercial building</option><option>Window replacement</option></select>
 <label for="msg">Anything else</label><textarea id="msg" rows="3"></textarea>
 <div class="acts" style="margin-top:20px"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">Send on WhatsApp</a><button class="btn alt" type="button" id="copy">Copy enquiry</button></div><p id="said" role="status"></p></form></div></section></main>
-<footer><div class="in"><div><img src="img/logo.png" width="419" height="402" loading="lazy" alt="Chaganti Constructions Pvt Ltd" style="width:230px;height:auto;margin-bottom:18px"><p>Residential and commercial construction, uPVC windows</p><p>Pictures on this site are 3D visualisations of designs, not photographs of completed work.</p></div><div><a href="#build">Construction</a><a href="#catalogue">Windows and doors</a><a href="#enquire">Contact</a></div></div></footer>
+<footer><div class="in"><div><img src="img/logo.png" width="419" height="402" loading="lazy" alt="Chaganti Constructions Pvt Ltd" style="width:230px;height:auto;margin-bottom:18px"><p>Residential and commercial construction, uPVC windows</p><p>Pictures on this site are 3D visualisations of designs, not photographs of completed work.</p></div><div><a href="#build">Construction</a><a href="#catalogue">Windows and doors</a><a href="#enquire">Contact</a><a href="tel:+919840475685">+91 98404 75685</a></div></div></footer>
 
 <style>
 dialog{width:calc(100% - 24px);max-width:1120px;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:2px;background:var(--bg);color:var(--ink);overflow:auto}dialog::backdrop{background:var(--night);opacity:.86}
-.dg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}#di{width:100%;height:auto;aspect-ratio:720/619;object-fit:cover;background:var(--line)}#dv{padding:18px 26px;background:var(--plate)}#dv svg{width:100%;height:190px}.dc{padding:30px;grid-row:1/3;grid-column:2}.dc h2{font-size:30px;padding-right:74px}.dc>p{margin-top:8px;color:var(--soft);font-size:15px}.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dg{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}#di{width:100%;height:auto;aspect-ratio:720/619;object-fit:cover;background:var(--line)}#dv{padding:18px 26px;background:var(--plate)}#dv svg{width:100%;height:190px}.dc{padding:30px;grid-row:1/3;grid-column:2}.dc h2{font-size:30px;padding-right:74px}.dc>p{margin-top:8px;color:var(--soft);font-size:15px}.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .x{position:absolute;right:16px;top:16px;z-index:1;min-height:44px;border:0;background:var(--bg);text-decoration:underline;padding:0 12px}#fin{border:0;padding:0;margin:18px 0 0}#fin legend{font-weight:600;font-size:15px;padding:0}#sw{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sw button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--soft)}#sw button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}#ar{margin:18px 0;font-weight:600;color:var(--ink)!important}
-@media(max-width:760px){.dg{grid-template-columns:minmax(0,1fr)}.dc{grid-row:auto;grid-column:auto;padding:20px 18px}.dc h2{padding:0;font-size:25px}}
+input[type=number]{appearance:textfield;-moz-appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#add:disabled{opacity:.45;cursor:not-allowed}@media(max-width:760px){.two{gap:8px}.two label{font-size:14px;white-space:nowrap}.two input{padding:10px 8px}#sw{gap:6px}#sw button{width:40px;height:40px}.dg{grid-template-columns:minmax(0,1fr)}.dc{grid-row:auto;grid-column:auto;padding:20px 18px}.dc h2{padding:0;font-size:25px}}
 </style>
 <dialog id="dlg" aria-labelledby="dn"><button class="x" id="cl">Close</button><div class="dg"><img id="di" alt="" width="720" height="619"><div class="dc"><h2 id="dn"></h2><p id="dd"></p><fieldset id="fin"><legend>Finish: <span id="fn"></span></legend><div id="sw"></div></fieldset>
-<div class="two"><label for="w">Width, mm<input id="w" type="number" min="300" max="9000" step="10"></label><label for="h">Height, mm<input id="h" type="number" min="300" max="6000" step="10"></label><label for="q">Quantity<input id="q" type="number" min="1" max="999"></label></div>
+<div class="two"><label for="w">Width mm<input id="w" type="number" inputmode="numeric" min="300" max="9000" step="10"></label><label for="h">Height mm<input id="h" type="number" inputmode="numeric" min="300" max="6000" step="10"></label><label for="q">Quantity<input id="q" type="number" inputmode="numeric" min="1" max="999"></label></div>
 <label for="g">Glass</label><select id="g"></select><p id="gd"></p><p id="ar" aria-live="polite"></p><button class="btn" id="add" style="width:100%">Add to enquiry</button></div><div id="dv"></div></div></dialog>
+<div id="toast" role="status" hidden><span id="tt"></span><a href="#enquire">View list</a></div><style>#toast{position:fixed;z-index:9;left:16px;right:16px;bottom:18px;margin:auto;max-width:420px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 18px;background:var(--night);color:var(--onnight);border-radius:4px;box-shadow:0 0 0 1.5px var(--act)}#toast[hidden]{display:none}#toast a{padding:11px 0;white-space:nowrap}input[aria-invalid=true]{border-color:var(--act);border-width:2px}</style>
 <script>{
 // Put the business WhatsApp number here, with country code and no +, e.g. 91XXXXXXXXXX
-const PHONE='';
+const PHONE='919840475685';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const KEY={'White':'white','Golden oak':'goldenoak','Walnut':'walnut','Anthracite grey':'anthracite','Black':'black','Champagne':'champagne','Bronze':'bronze','Teak wood look':'teak'},img=(c,f)=>`img/${c.id}-${KEY[FIN[c.m][f][0]]}.webp`;
 const FIN={u:[['White','#f7f7f4'],['Golden oak','#b9793c'],['Walnut','#64402b'],['Anthracite grey','#454b50'],['Black','#24272a']],a:[['Black','#24272a'],['White','#f7f7f4'],['Anthracite grey','#454b50'],['Champagne','#c3ad8b'],['Bronze','#6e543c'],['Teak wood look','#94582f']]};
@@ -156,12 +157,12 @@ function draw(c,w,h,col,gl){
 const pic=(c,w,h,col,gl,dim)=>{const m=Math.max(w,h),f=m*.055,p=dim?m*.17:20,s=m*.004;return `<svg viewBox="${dim?-m*.03:-20} -20 ${w+p+m*(dim?.03:.0)+20} ${h+p+20}" ${dim?`role="img" aria-label="${c.n}, ${w} by ${h} millimetres"`:'aria-hidden="true"'}>${draw(c,w,h,col,gl)}${dim?`<g fill="none" stroke="var(--ink)" stroke-width="${s}"><path d="M0 ${h+f*.4}v${f*1.1}M${w} ${h+f*.4}v${f*1.1}M0 ${h+f}H${w}M${w+f*.4} 0h${f*1.1}M${w+f*.4} ${h}h${f*1.1}M${w+f} 0V${h}"/></g><g fill="var(--ink)" font-size="${f}" text-anchor="middle"><text x="${w/2}" y="${h+f*2.2}">${w} mm</text><text transform="translate(${w+f*2.1} ${h/2}) rotate(-90)">${h} mm</text></g>`:''}</svg>`};
 
 // Catalogue
-const flt={fm:'',fk:''};
+const pick={},flt={fm:'',fk:''};
 function grid(){const L=C.filter(c=>(!flt.fm||c.m==flt.fm)&&(!flt.fk||c.k==flt.fk));$('count').textContent=L.length+' designs';
- $('grid').innerHTML=L.map(c=>`<li data-id="${c.id}"><button class="o"><img src="${img(c,0)}" width="720" height="619" loading="lazy" alt="${MN[c.m]} ${c.n.toLowerCase()} fitted in a wall"><h3>${c.n}</h3><span>${MN[c.m]}, ${c.r[0]} to ${c.r[1]} mm wide</span></button><div class="sw">${FIN[c.m].map((f,i)=>`<button data-i="${i}" aria-label="${f[0]}" title="${f[0]}" aria-pressed="${!i}" style="--c:${f[1]}"></button>`).join('')}</div></li>`).join('')}
+ $('grid').innerHTML=L.map(c=>`<li data-id="${c.id}"><button class="o"><img src="${img(c,pick[c.id]||0)}" width="720" height="619" loading="lazy" alt="${MN[c.m]} ${c.n.toLowerCase()} fitted in a wall"><h3>${c.n}</h3><span>${MN[c.m]}, ${c.r[0]} to ${c.r[1]} mm wide</span></button><div class="sw">${FIN[c.m].map((f,i)=>`<button data-i="${i}" aria-label="${f[0]}" title="${f[0]}" aria-pressed="${i==(pick[c.id]||0)}" style="--c:${f[1]}"></button>`).join('')}</div></li>`).join('')}
 for(const k of['fm','fk'])$(k).onclick=e=>{const b=e.target.closest('button');if(!b)return;flt[k]=b.dataset.v;for(const x of $(k).children)x.setAttribute('aria-pressed',x==b);grid()};
 $('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const l=b.closest('li'),c=by(l.dataset.id);if(b.className=='o')return open(c,+(l.querySelector('[aria-pressed=true]').dataset.i));
- for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x==b);l.querySelector('img').src=img(c,b.dataset.i)};grid();
+ for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x==b);pick[c.id]=+b.dataset.i;l.querySelector('img').src=img(c,b.dataset.i)};grid();
 
 // Size and finish dialog
 let cur,fi=0;const ft=m=>{const t=Math.round(m/25.4);return Math.floor(t/12)+"'"+t%12+'"'},sq=(w,h)=>w*h/92903.04;
@@ -169,13 +170,20 @@ $('g').innerHTML=GL.map((g,i)=>`<option value="${i}">${g[0]}</option>`).join('')
 const val=(i,a,b)=>Math.min(b,Math.max(a,Math.round(+$(i).value)||a));
 function open(c,f=0){cur=c;fi=f;$('dn').textContent=MN[c.m]+' '+c.n[0].toLowerCase()+c.n.slice(1);$('dd').textContent=c.t;$('w').value=c.s[0];$('h').value=c.s[1];$('q').value=1;$('g').value=c.k=='d'||c.d=='grid'?1:0;
  $('sw').innerHTML=FIN[c.m].map((f,i)=>`<button type="button" data-i="${i}" aria-label="${f[0]}" style="background:${f[1]}"></button>`).join('');upd();if(!$('dlg').open)$('dlg').showModal()}
-function upd(){const w=val('w',300,9000),h=val('h',300,6000),q=val('q',1,999),r=cur.r,out=w<r[0]||w>r[1]||h<r[2]||h>r[3];
- $('dv').innerHTML=pic(cur,w,h,FIN[cur.m][fi][1],GL[$('g').value][1],1);$('di').src=img(cur,fi);$('di').alt=$('dn').textContent+', '+FIN[cur.m][fi][0].toLowerCase();$('gd').textContent=GL[$('g').value][2];$('fn').textContent=FIN[cur.m][fi][0];[...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==fi));
+const LIM={w:['Width',300,9000,' mm'],h:['Height',300,6000,' mm'],q:['Quantity',1,999,'']};
+function upd(){const bad=Object.keys(LIM).find(i=>{const v=$(i).value.trim(),n=+v;return !v||!Number.isInteger(n)||n<LIM[i][1]||n>LIM[i][2]});$('add').disabled=!!bad;for(const i in LIM)$(i).setAttribute('aria-invalid',i==bad);
+ $('di').src=img(cur,fi);$('di').alt=$('dn').textContent+', '+FIN[cur.m][fi][0].toLowerCase();$('gd').textContent=GL[$('g').value][2];$('fn').textContent=FIN[cur.m][fi][0];[...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==fi));
+ if(bad){const [n,a,b,u]=LIM[bad];$('ar').textContent=`${n} should be a whole number from ${a} to ${b}${u}.`;return}
+ const w=val('w',300,9000),h=val('h',300,6000),q=val('q',1,999),r=cur.r,out=w<r[0]||w>r[1]||h<r[2]||h>r[3];
+ $('dv').innerHTML=pic(cur,w,h,FIN[cur.m][fi][1],GL[$('g').value][1],1);
  $('ar').textContent=`${ft(w)} × ${ft(h)}, ${(sq(w,h)*q).toFixed(1)} sq ft${q>1?' in total':''}.`+(out?` Outside the usual ${r[0]}–${r[1]} × ${r[2]}–${r[3]} mm range, so we will check it on site.`:'')}
 for(const i of['w','h','q','g'])$(i).addEventListener('input',upd);
 $('sw').onclick=e=>{const b=e.target.closest('button');if(b){fi=+b.dataset.i;upd()}};
 $('cl').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
 
+let tm;$('toast').onclick=e=>{if(e.target.closest('a'))$('toast').hidden=true};
+$('mb').onclick=()=>$('mb').setAttribute('aria-expanded',$('nav').classList.toggle('on'));$('nav').onclick=e=>{if(e.target.closest('a')){$('nav').classList.remove('on');$('mb').setAttribute('aria-expanded',false)}};
+if(!PHONE)$('wa').textContent='Share on WhatsApp';
 // Enquiry list, remembered in this browser
 let L=[];const FS=['name','tel','area','need','msg'];
 try{const s=JSON.parse(localStorage.chaganti||'{}');L=(s.L||[]).filter(x=>by(x.id)&&GL[x.g]&&FIN[by(x.id).m][x.f]&&x.w>0&&x.h>0&&x.q>0);for(const i of FS)if(s[i])$(i).value=s[i]}catch{}
@@ -184,11 +192,11 @@ const total=()=>L.reduce((s,x)=>s+sq(x.w,x.h)*x.q,0).toFixed(1);
 const text=()=>['Enquiry for Chaganti Constructions',...[['Name','name'],['Phone','tel'],['Site','area'],['Need','need'],['Note','msg']].filter(([,i])=>$(i).value.trim()).map(([n,i])=>n+': '+$(i).value.trim()),...(L.length?['',...L.map((x,i)=>i+1+'. '+line(x)),'Total area: '+total()+' sq ft']:[])].join('\n');
 function save(){$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(text());try{localStorage.chaganti=JSON.stringify({L,...Object.fromEntries(FS.map(i=>[i,$(i).value]))})}catch{}}
 function list(){$('empty').hidden=L.length>0;$('n').textContent=L.length?` (${L.length})`:'';$('list').innerHTML=L.map((x,i)=>{const c=by(x.id);return `<li><img src="${img(c,x.f)}" alt=""><div><h3>${c.n}</h3><span>${MN[c.m]}, ${+x.w} × ${+x.h} mm, ${FIN[c.m][x.f][0].toLowerCase()}, ${GL[x.g][0].toLowerCase()}, quantity ${+x.q}</span></div><button data-i="${i}" aria-label="Remove ${c.n}">Remove</button></li>`}).join('');$('tot').textContent=L.length?`Total ${total()} sq ft`:'';$('tot').hidden=!L.length;save()}
-$('add').onclick=()=>{L.push({id:cur.id,w:val('w',300,9000),h:val('h',300,6000),q:val('q',1,999),f:fi,g:+$('g').value});list();$('dlg').close();$('count').textContent=`Added. ${L.length} in your enquiry.`};
+$('add').onclick=()=>{L.push({id:cur.id,w:val('w',300,9000),h:val('h',300,6000),q:val('q',1,999),f:fi,g:+$('g').value});list();$('dlg').close();$('toast').hidden=false;$('tt').textContent=`Added. ${L.length} in your enquiry.`;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,6000)};
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){L.splice(+b.dataset.i,1);list()}};
 $('f').addEventListener('input',save);$('f').onsubmit=e=>e.preventDefault();
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('said').textContent='Copied. Paste it into WhatsApp, SMS or email.'}catch{$('said').textContent='Copying is blocked here. Use Send on WhatsApp instead.'}};
-$('ph').textContent=PHONE?'Phone and WhatsApp: +'+PHONE:'';list();
+list();
 // Structure to finished home
 $('ba').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
 }</script></body></html>
